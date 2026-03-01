@@ -1,0 +1,13 @@
+{
+  "name": "TP Docker BTS SIO",
+  "image": "codercom/enterprise-base:ubuntu",
+  "features": {
+    "docker-in-docker": "latest"
+  },
+  "postCreateCommand": "echo '✅ Environnement TP Docker prêt !'",
+  "customizations": {
+    "coder": {
+      "disable_automatic_updates": true
+    }
+  }
+}
